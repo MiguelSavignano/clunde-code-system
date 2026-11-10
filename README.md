@@ -1,5 +1,9 @@
 # claude-code-system
 
+Article about my AI path:
+
+[https://miguelsavignano.wordpress.com/](https://miguelsavignano.wordpress.com/2026/10/24/building-my-own-ai-engineering-environment/)
+
 Skills and agents for Claude Code that encode how a web team works with AI: from refining a
 ticket to shipping, observing and operating the change in production.
 
